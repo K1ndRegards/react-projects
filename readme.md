@@ -13,7 +13,7 @@ A personal collection of React.js learning projects, practice apps, and UI exper
 ```text
 react-projects/
 ├── templates/
-│   └── tailwind-starter/   # Base starter template with Tailwind CSS setup
+│   └── project-starter/    # Base starter template with React, Vite & Tailwind CSS setup
 └── ...                     # Upcoming React projects & course exercises
 ```
 
