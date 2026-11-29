@@ -21,10 +21,10 @@ react-projects/
 
 ## 🚀 Projects
 
-| Project                          | Description                                                | Tech Stack                |
-| :------------------------------- | :--------------------------------------------------------- | :------------------------ |
-| **`templates/tailwind-starter`** | Reusable starter template pre-configured with Tailwind CSS | HTML, CSS, Tailwind CSS   |
-| _More coming soon..._            | _Currently working through React fundamentals & hooks_     | React, Vite, Tailwind CSS |
+| Project                         | Description                                                              | Tech Stack                            |
+| :------------------------------ | :----------------------------------------------------------------------- | :------------------------------------ |
+| **`templates/project-starter`** | Reusable starter template pre-configured with React, Vite & Tailwind CSS | React, JavaScript, Vite, Tailwind CSS |
+| _More coming soon..._           | _Currently working through React fundamentals & hooks_                   | React, Vite, Tailwind CSS             |
 
 ---
 
