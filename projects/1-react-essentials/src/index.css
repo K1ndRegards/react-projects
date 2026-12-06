@@ -1,1 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Quicksand', sans-serif;
+  --font-condensed: 'Roboto Condensed', sans-serif;
+}
+
+@utility gradient-title {
+  @apply bg-[linear-gradient(40deg,#ea00ff,#ea00ff,#03d5ff,#03d5ff)] bg-clip-text text-transparent drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)];
+}
+
+@utility tab-button {
+  @apply py-2 px-4 rounded-lg font-condensed cursor-pointer transition-all duration-200 ease-in-out bg-transparent text-[#a18aba];
+}
+
+@utility default-tab {
+  @apply hover:bg-[#1b082f] hover:text-[#ebe7ef];
+}
+
+@utility active-tab {
+  @apply bg-[#7925d3] text-[#ebe7ef];
+}

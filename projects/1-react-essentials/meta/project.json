@@ -1,0 +1,9 @@
+{
+  "title": "React Essentials",
+  "slug": "1-react-essentials",
+  "description": "Simple dynamic webpage for practicing react essentials.",
+  "technologies": ["HTML", "CSS", "Tailwind CSS", "JavaScript", "React.js"],
+  "difficulty": 2,
+  "date": "2026-12-05",
+  "screenshot": "screenshot.webp"
+}
