@@ -1,1 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+
+  /* Backgrounds & Borders */
+  --color-page-bg: #f8f9fa; /* Page background color */
+  --color-card-bg: #fff; /* Component/card background color */
+  --color-border: #e5e7eb; /* Border color */
+  --color-badge-bg: #e2e8f0; /* Badge color */
+
+  /* Accent */
+  --color-accent: #372aac; /* Primary accent color */
+  --color-accent-light: #432dd7; /* Accent button background color */
+  --color-accent-bg: #eef2ff; /* Accent background color (e.g., tag badges) */
+  --color-accent-bg-dark: #e0e7ff;
+
+  /* Text */
+  --color-text-heading: #182033; /* Headings text color */
+  --color-text-body: #45556c; /* Body text color (subtitles, descriptions) */
+  --color-text-input: #697386; /* Input text color */
+  --color-filter-tag: #314158; /* Filter tag button color */
+}
+
+@utility tag-button-default {
+  @apply border border-border bg-page-bg text-filter-tag;
+}
+
+@utility tag-button-active {
+  @apply bg-accent-light text-white;
+}
