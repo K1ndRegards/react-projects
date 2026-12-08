@@ -1,9 +1,9 @@
 {
-  "title": "",
-  "slug": "",
-  "description": "",
-  "technologies": [],
-  "difficulty": 0,
-  "date": "",
+  "title": "Item List App",
+  "slug": "2-item-list",
+  "description": "Item list application build via react.js for practicing react essentials.",
+  "technologies": ["HTML", "CSS", "Tailwind CSS", "JavaScript", "React.js"],
+  "difficulty": 3,
+  "date": "2026-12-07",
   "screenshot": "screenshot.webp"
 }
