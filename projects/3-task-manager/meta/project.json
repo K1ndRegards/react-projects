@@ -1,0 +1,9 @@
+{
+  "title": "Task Manager App",
+  "slug": "3-task-manager",
+  "description": "Task manager application built via react.js for practicing purposes.",
+  "technologies": ["HTML", "CSS", "Tailwind CSS", "JavaScript", "React.js"],
+  "difficulty": 4,
+  "date": "2026-12-09",
+  "screenshot": "screenshot.webp"
+}

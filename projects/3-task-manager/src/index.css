@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+
+  --color-accent: #4f39f6;
+  --color-accent-light: #615fff;
+
+  --color-bg-page: #f6f7f9;
+  --color-bg-surface: #fff;
+  --color-surface-strong: #f8fafc;
+  --color-border-default: #e2e8f0;
+  --color-dark: #1d293d;
+
+  --color-text-heading: #020618;
+  --color-text-body: #62748e;
+  --color-text-strong: #314158;
+  --color-text-muted: #90a1b9;
+  --color-placeholder: #90a1b9;
+}
+
+@utility app-shell {
+  @apply max-w-296 mx-auto w-full;
+}
+
+/* Status button styles */
+@utility status-button-default {
+  @apply bg-transparent text-text-body;
+}
+
+@utility status-button-active {
+  @apply shadow-sm bg-white text-text-heading;
+}
+
+/* Priority button styles */
+@utility priority-button-default {
+  @apply bg-white text-text-body;
+}
+
+@utility priority-button-active {
+  @apply bg-dark text-white;
+}
