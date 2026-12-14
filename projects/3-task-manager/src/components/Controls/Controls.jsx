@@ -35,7 +35,7 @@ export default function Controls({
         <div className="relative max-w-105 w-full">
           <input
             type="text"
-            onChange={onSearchChange}
+            onChange={(e) => onSearchChange(e.target.value)}
             id="search"
             name="search"
             placeholder="Search tasks or subtasks..."
@@ -101,7 +101,7 @@ export default function Controls({
           <button
             type="button"
             onClick={handleToggleAll}
-            className="font-medium"
+            className="font-medium cursor-pointer hover:text-text-strong"
           >
             Toggle all
           </button>
@@ -109,7 +109,7 @@ export default function Controls({
           <button
             type="button"
             onClick={handleClearCompleted}
-            className="font-medium"
+            className="font-medium cursor-pointer hover:text-text-strong"
           >
             Clear completed
           </button>

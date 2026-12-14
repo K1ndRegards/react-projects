@@ -19,6 +19,18 @@
   --color-text-strong: #314158;
   --color-text-muted: #90a1b9;
   --color-placeholder: #90a1b9;
+
+  --color-badge-low-bg: #ecfdf5;
+  --color-badge-low-text: #007a55;
+  --color-badge-low-border: #a4f4cf;
+
+  --color-badge-medium-bg: #fffbeb;
+  --color-badge-medium-text: #bb4d00;
+  --color-badge-medium-border: #fee685;
+
+  --color-badge-high-bg: #fff1f2;
+  --color-badge-high-text: #c70036;
+  --color-badge-high-border: #ffccd3;
 }
 
 @utility app-shell {
@@ -41,4 +53,21 @@
 
 @utility priority-button-active {
   @apply bg-dark text-white;
+}
+
+/* Badge styles */
+@utility badge-default {
+  @apply border-border-default bg-surface-strong;
+}
+
+@utility badge-low {
+  @apply text-badge-low-text border-badge-low-border bg-badge-low-bg;
+}
+
+@utility badge-medium {
+  @apply text-badge-medium-text border-badge-medium-border bg-badge-medium-bg;
+}
+
+@utility badge-high {
+  @apply text-badge-high-text border-badge-high-border bg-badge-high-bg;
 }
